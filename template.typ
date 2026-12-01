@@ -200,3 +200,5 @@
 #let St = math.op("St")
 #let un = math.op("un")
 #let Alg = math.op("Alg")
+#let rss = math.op("rss")
+#let supp = math.op("supp")
