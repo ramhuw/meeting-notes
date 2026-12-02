@@ -189,6 +189,7 @@
 #let dd = math.op("d")
 #let Ind = math.op("Ind")
 #let ind = math.op("ind")
+#let Ind = math.op("Ind")
 #let Hom = math.op("Hom")
 #let ord = math.op("ord")
 #let Ad = math.op("Ad")

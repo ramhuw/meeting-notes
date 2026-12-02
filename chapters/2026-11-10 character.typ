@@ -1,4 +1,4 @@
-#import "../template.typ":*
+#import "../template.typ": *
 
 = Nov 10
 
@@ -8,7 +8,7 @@ Assume $(pi, V)$ is an irreducible smooth admissible $G$ representation of finit
 $
   e_K = frac(bold(1)_K, vol(K)), quad P_K = pi(e_K)
 $
-this $P_K$ is a projection onto $V^K$. 
+this $P_K$ is a projection onto $V^K$.
 $
   Theta_pi (frac(bold(1)_(gamma K), vol(K))) = tr(pi(gamma) P_K)
 $
@@ -20,8 +20,8 @@ $
 
 1. Choose a compact open subgroup $K_0 subset J$ small so that $gamma K_0 subset U$. If $K subset K_0$, we have
 $
-  Theta_pi (frac(bold(1)_(gamma K), vol(K))) &= tr(pi(gamma) P_K P_J)\
-  &= tr(pi(gamma) P_J)
+  Theta_pi (frac(bold(1)_(gamma K), vol(K))) & = tr(pi(gamma) P_K P_J) \
+                                             & = tr(pi(gamma) P_J)
 $
 and the same equality holds for $K_0$, thus
 $
@@ -34,10 +34,10 @@ $
 $
 and
 $
-  theta_pi(y) &= tr (pi(y) P_J)\
-  &= tr(pi(gamma) pi(k) P_J)\
-  &= tr(pi(gamma) P_J)\
-  &= theta_pi (gamma)
+  theta_pi(y) & = tr (pi(y) P_J) \
+              & = tr(pi(gamma) pi(k) P_J) \
+              & = tr(pi(gamma) P_J) \
+              & = theta_pi (gamma)
 $
 thus $theta_pi$ is constant on $gamma K_0$.
 
@@ -47,7 +47,7 @@ $
 $
 where $K$ is some small compact open set.
 $
-  Theta_pi (f) &= sum_i a_i Theta_pi (bold(1)_(x_i K))\
-  &= sum_i a_i vol(K) theta_pi (x_i)\
-  &= integral_(G^rss) f(g) theta_pi (g) dd g
+  Theta_pi (f) & = sum_i a_i Theta_pi (bold(1)_(x_i K)) \
+               & = sum_i a_i vol(K) theta_pi (x_i) \
+               & = integral_(G^rss) f(g) theta_pi (g) dd g
 $
